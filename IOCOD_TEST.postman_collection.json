@@ -1,0 +1,79 @@
+{
+	"info": {
+		"_postman_id": "7d843b21-0955-42ca-a43f-ebef9aee165b",
+		"name": "IOCOD_TEST",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "10260208"
+	},
+	"item": [
+		{
+			"name": "dashboard/summary",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/dashboard/summary",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"dashboard",
+						"summary"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "upload-bank-statements",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "statements[0]",
+							"type": "file",
+							"src": "/C:/Users/ansal/Downloads/dummy_statement_1.pdf"
+						},
+						{
+							"key": "statements[1]",
+							"type": "file",
+							"src": "/C:/Users/ansal/Downloads/dummy_statement_2.pdf"
+						},
+						{
+							"key": "statements[2]",
+							"type": "file",
+							"src": "/C:/Users/ansal/Downloads/Sample-CSV-Bank-Statement.xlsx"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/merchant/1/upload-bank-statement",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"merchant",
+						"1",
+						"upload-bank-statement"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
